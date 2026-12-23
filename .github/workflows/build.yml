@@ -23,7 +23,7 @@ jobs:
         --user 1001:1001
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           show-progress: false
       - name: 📦 Composer Update
